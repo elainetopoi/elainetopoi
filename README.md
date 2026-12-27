@@ -6,7 +6,7 @@
 
 *Higher structures, mathematical foundations, and formal reasoning.*
 
-<img src="assets/observatory.svg" width="100%" alt="Procedurally generated pixel-art mathematical observatory" />
+<img src="./observatory.svg" width="100%" alt="Procedurally generated pixel-art mathematical observatory" />
 
 [![Lean 4](https://img.shields.io/badge/Lean_4-formalization-6B78A8?style=flat-square&logo=lean)](https://lean-lang.org/)
 [![Rzk](https://img.shields.io/badge/Rzk-synthetic_homotopy-8067A8?style=flat-square)](https://rzk-lang.github.io/)
@@ -92,7 +92,7 @@ Alongside pure mathematics, I study physics and the mathematical structures used
 
 ## Elsewhere
 
-- **GitHub:** [@YOUR-USERNAME](https://github.com/YOUR-USERNAME)
+- **GitHub:** [@ELAINE_TOPOI](https://github.com/elainetopoi)
 - **Email:** YOUR-EMAIL
 - **Website / academic page:** YOUR-WEBSITE
 
