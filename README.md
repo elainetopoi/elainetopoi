@@ -6,13 +6,11 @@
 
 *Higher structures, mathematical foundations, and formal reasoning.*
 
-<img src="./observatory.svg" width="100%" alt="Procedurally generated pixel-art mathematical observatory" />
+<img src="https://simonboulier.files.wordpress.com/2016/01/three-diag2.png?w=650" width="100%"/>
 
 [![Lean 4](https://img.shields.io/badge/Lean_4-formalization-6B78A8?style=flat-square&logo=lean)](https://lean-lang.org/)
 [![Rzk](https://img.shields.io/badge/Rzk-synthetic_homotopy-8067A8?style=flat-square)](https://rzk-lang.github.io/)
 [![Haskell](https://img.shields.io/badge/Haskell-functional_programming-7B68A6?style=flat-square&logo=haskell&logoColor=white)](https://www.haskell.org/)
-[![Rust](https://img.shields.io/badge/Rust-systems_programming-B87955?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org/)
-[![Python](https://img.shields.io/badge/Python-computing-6687A5?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 
 </div>
 
@@ -20,37 +18,25 @@
 
 ## About
 
-I am a pure mathematician working primarily in **category theory**, with interests in higher category theory, homotopy theory, Homotopy Type Theory, and dependent type theory.
+I consider myself a category theorist, that means i have been working primarily in **category theory**, with interests in higher category theory (=\((\infty,n)\)-categories primarly in the model of Joyal of quasicategories, inestable and stable homotopy theory, Homotopy Type Theory (HoTT) and its flavors like Cohesive HoTT, and dependent type theory itself.
 
-I am interested in the structural foundations of mathematics: how mathematical theories can be expressed categorically, how higher-dimensional structures arise in homotopy theory, and how type-theoretic foundations make these structures precise.
+I am interested in the structural foundations of mathematics, that means, how mathematical theories can be expressed categorically using higher structures and the topos theory for example in the sense of Olivia Caramello and how higher-dimensional structures arise in homotopy theory, and how type-theoretic foundations make these structures precise.
+
+I work too in non-synthetic mathematics for example when i work in Quillen model categories, non-weak factorizacion systems in triangulated categories, homotopical algebra, Grothendieck's derivators and their sense of \(\infty\)-grupoids in joint with the definition of Georges Maltsiniotis.
 
 I also work with proof assistants and functional programming languages. I see formalization not only as a way to verify established mathematics, but also as a setting in which to investigate definitions, constructions, and the architecture of mathematical proofs.
 
-My broader interests include topology, algebra, geometry, logic, and the mathematical structures appearing in physics.
-
-## Research interests
-
-- **Category theory:** adjunctions, monads, Kan extensions, ends and coends, derivators.
-- **Higher category theory:** bicategories, tricategories, ∞-categories, quasicategories, Segal spaces.
-- **Homotopy theory:** model categories, homotopical algebra, homotopy limits and colimits.
-- **Homotopy Type Theory:** univalent foundations, identity types, higher inductive types, ∞-groupoids.
-- **Dependent type theory:** universes, dependent functions, inductive types, normalization, type-theoretic semantics.
-- **Synthetic mathematics:** categorical and homotopical foundations.
-- **Geometry and mathematical physics:** geometric structures, algebraic methods, and the mathematics underlying physical theories.
+Therefore, my broader interests include algebraic topology, homotopical/homological/... algebra, algebraic geometry, logic (type theory mainly), and the mathematical structures appearing in physics like in the work of Urs Schreiber.
 
 ## Mathematical work
 
-I use this profile to collect research notes, formalization experiments, mathematical software, and open-source projects.
+I use this profile to collect research notes, formalization experiments, mathematical software, and open-source projects :3 
 
 Some topics I am developing or studying include:
 
 - Categorical and homotopical methods in the study of automata and bisimulation.
 - Ends, coends, and their role in higher and synthetic category theory.
-- Computational approaches to E∞-modules and higher-categorical constructions.
-- Diagrammatic methods in higher topos theory.
-- Type-theoretic implementations and small proof-checking systems.
-
-Project status and technical details are documented in the corresponding repositories.
+- Type-theoretic implementations and small proof-checking systems like my small Löf proof assistant.
 
 ## Formal mathematics
 
@@ -69,10 +55,8 @@ Current areas of exploration include:
 | Tool | Areas of use |
 |---|---|
 | **Lean 4** | Theorem proving, dependent types, formal mathematics |
-| **Rzk** | Synthetic homotopy theory and type-theoretic foundations |
+| **Rzk** | Formalization of Riehl-Shulman model of Synthetic \((\infty,1)\)-categories using Rezk types, topes and interval \(\mathbb{I}\) |
 | **Haskell** | Functional programming, type systems, mathematical software |
-| **Rust** | Systems programming and reliable software |
-| **Python** | Scientific computing, experimentation, mathematical tooling |
 
 ## Software interests
 
@@ -88,18 +72,17 @@ I value correctness, clear abstractions, readable implementations, and software 
 
 ## Physics
 
-Alongside pure mathematics, I study physics and the mathematical structures used to formulate physical theories. I am especially interested in the roles of geometry, algebra, symmetry, and abstraction in mathematical physics.
-
+Alongside pure mathematics, I (formally) study physics and the mathematical structures used to formulate physical theories. I am especially interested in the formalization work of Urs Schreiber using \((\infty)\)-categories and some flavours of HoTT. But i interested in the physics itself like the gauge and the variational formulation of Einstein's General Relativity and Yang Mills Theory, and recently i have some interest in fluid mechanics using the theory of principal \(G\)-bundles. <3
 ## Elsewhere
 
 - **GitHub:** [@ELAINE_TOPOI](https://github.com/elainetopoi)
-- **Email:** YOUR-EMAIL
-- **Website / academic page:** YOUR-WEBSITE
+- **Email:** elaine_topoi@proton.me
+- **Website / academic page:** (in process)
 
 ---
 
 <div align="center">
 
-*Mathematics is not only the study of objects, but also of the structures and relations that make them intelligible.*
+*My favorites theormes are the Ninja Yoneda Lemma, the Curry-Howard-Lambek isomorphism, the Dold-Kan theorem and finally the Freyd-Mitchell embedding theorem*
 
 </div>
